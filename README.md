@@ -101,6 +101,11 @@ applying feature engineering techniques
 
 building and evaluating an end-to-end ML pipeline
 
+## Results
+- Linear Regression R² Score: ~0.81
+- This means the model explains around 81% of the variance in house prices.
+
+
 ## Future Improvements
 
 include location-based features
